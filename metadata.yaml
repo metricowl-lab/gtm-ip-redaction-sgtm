@@ -1,5 +1,10 @@
 homepage: "https://www.metricowl.co.uk/gtm-templates"
 documentation: "https://github.com/metricowl-lab/gtm-ip-redaction-sgtm#readme"
 versions:
+  - sha: a582d920991721fe405f1d2b56ab8d0e09c2b8af
+    changeNotes: |-
+      Template name now starts with Metric Owl and says whether it's a tag or a variable.
+      Description links to the documentation and support page.
+      Licence copyright line filled in.
   - sha: b9e259d6ced089fb52dc3db86fceba7241643d84
     changeNotes: Initial release.
