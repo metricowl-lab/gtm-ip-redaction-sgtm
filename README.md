@@ -40,3 +40,5 @@ With consent granted, the variable returns the `ip_override` value the client se
 Apache License 2.0. See [LICENSE](LICENSE).
 
 Built and maintained by Marc Alexander at [Metric Owl](https://www.metricowl.co.uk), a GA4 and Google Tag Manager consultancy in London. Issues and suggestions are welcome.
+
+> **Email notice:** the Metric Owl email address is for legitimate enquiries only, such as questions about this template. Unsolicited marketing emails will be reported.
